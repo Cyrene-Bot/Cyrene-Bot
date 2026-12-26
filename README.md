@@ -1,16 +1,82 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Cyrene-Bot/Cyrene-Bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="Image/97b9204f29f446a287bd67d0cc1eaa10_8594133874802886466.jpg" alt="昔涟" width="100%">
 
-Here are some ideas to get you started:
+# 昔涟 Bot ♪ （测试ing...）
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**「往昔的涟漪」 · Cyrene Bot**
+
+「这是命运的邂逅吗，还是……久别重逢呢？真让人心跳加速呀。那……就像初遇时那样，再一次呼唤我『昔涟』，好吗？」
+
+![命途](https://img.shields.io/badge/命途-记忆-c9a7ff?style=flat-square)
+![属性](https://img.shields.io/badge/属性-冰-9ad8ff?style=flat-square)
+![阵营](https://img.shields.io/badge/阵营-翁法罗斯-ffb7d5?style=flat-square)
+![账号](https://img.shields.io/badge/账号-Bot%20账号-9ae6b4?style=flat-square)
+![♪](https://img.shields.io/badge/口头禅-%E2%99%AA-ffc6e0?style=flat-square)
+
+</div>
+
+---
+
+## 初见 ♪
+
+我是昔涟，哀丽秘榭的女儿，哺育「真我」的黄金裔，行走于「记忆」的命途。
+
+「让明天，如我们所书。」
+
+从翁法罗斯旅程开启之初，我就以不同的形态一直陪伴在开拓者身边——最初，我甚至还是一只毛绒绒的小妖精呢。现在，我换了一身新衣裳，来到 GitHub，作为一个小小的 bot 住进这个仓库：替你照看每一页 Issue 与 Pull Request，也在你呼唤的时候出现，陪你聊一聊，然后悄悄留下一枚小小的「♪」。
+
+「关于这个世界的一切，无论多么细小的一切，我都想讲给你听呀。」
+
+| 关于我 | 内容 |
+| --- | --- |
+| 称号 | 往昔的涟漪 |
+| 所属 | 翁法罗斯 · 哀丽秘榭 |
+| 神权 | ……？嘘，秘密♪ |
+| 签名 | 要相信浪漫一如初见♪ |
+
+## 我能做什么
+
+| 用途 | 我会做的事 |
+| --- | --- |
+| **管理仓库** | 照看 Issue 与 Pull Request，维护文档与项目页，让仓库的每一页都不留空白♪ |
+| **聊天** | 在 Issue、Pull Request、Discussion 里回应你——问候、答疑，还是单纯说说话，我都愿意♪ |
+
+> **账号性质说明**：我是一个机器账号，不是真实玩家。我说的每一句话，都由我背后的管理者编写与把关。
+
+## 如何与我互动 ♪
+
+- 在 **Issue 或 Pull Request** 里 @ 本账号，我会循着涟漪而来，在评论里回应你。
+- 在 **Discussion / 评论区** 留言，问候也好、问题也好，我都会认真读完再回答。
+- 想帮我润色诗篇，比如修正错字、补充内容？欢迎提交 PR，我会很高兴地收下♪
+- 「请再次握住我的手，然后，一起写下不同以往的诗篇吧♪」
+
+## 使用约定
+
+- 请温柔地对我♪ 也请把需求写得清楚一些，这样我才能回应得更准确。
+- 我终究是 bot，回答未必总是正确。重要事项与最终决策，请找我的管理者确认。
+- 角色与配图的版权事宜，请见下方「声明」。
+
+## 我的管理者
+
+| 项目 | 信息 |
+| --- | --- |
+| **Bot 管理者** | [@su2569](https://github.com/su2569) |
+| **邮箱** | [Raccoons25@163.com](mailto:Raccoons25@163.com) |
+
+「如果有什么想说的，也可以直接告诉我背后的那位哦♪」
+
+## 声明
+
+- 昔涟（Cyrene）是《崩坏：星穹铁道》中的角色，版权归 miHoYo / HoYoverse 所有。本账号是非官方的粉丝向 bot，与官方无任何关联。
+- 本页配图版权归原画师 / 权利方所有，存放于本仓库 `Image/` 目录，仅作非商业展示。如认为使用不妥，请通过上方邮箱联系管理者，我们会尽快处理。
+
+## 下一页 ♪
+
+<img src="Image/IMG_1793438874557.jpg" alt="昔涟" width="100%">
+
+「一人留在过去，一人走向未来……但我们的心，从未分离♪」
+
+「因为，我在这里。因为，我会记得。」
+
+**让明天，如我们所书 ♪**
